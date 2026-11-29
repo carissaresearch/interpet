@@ -1,0 +1,5 @@
+model,n_tests,n_sig_raw_fdr,n_sig_partial_fdr,mean_abs_r_shrinkage,n_strong_matches
+M1: ESM-2 + XGBoost,3340,2517,2000,0.06384362388290436,37
+M3: ProtT5 + XGBoost,3340,2395,1995,0.055888410537357366,19
+M7: Graph (chain edges),3340,2518,952,0.12186800525771332,0
+M8: Graph (contact-map edges),3340,2541,1023,0.11183910266132972,0
